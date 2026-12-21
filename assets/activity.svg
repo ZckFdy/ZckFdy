@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 195" width="960" height="195">
-<rect width="960" height="195" fill="#151d27" rx="9"/>
-<path d="M0 46 H960 M326 46 V195" stroke="#384657"/>
-<path d="M19 14 h9 l-8 17 h-9z M33 14h9l-8 17h-9z M47 14h9l-8 17h-9z" fill="#ffbf32"/>
-<text x="68" y="29" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffbf32" text-anchor="start">GITHUB   /   PUBLIC PROJECTS</text>
-<text x="934" y="29" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#aebdcc" text-anchor="end">ZCKFDY    //    07</text>
+<rect width="960" height="195" fill="#171924" rx="9"/>
+<path d="M0 46 H960 M326 46 V195" stroke="#404455"/>
+<path d="M33 8 Q36 16 45 22 Q36 25 33 36 Q30 25 21 22 Q30 16 33 8 Z M51 9 L54 15 L59 17 L54 19 L51 25 L49 19 L44 17 L49 15 Z" fill="#99e5d8"/>
+<text x="68" y="29" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#99e5d8" text-anchor="start">GITHUB   /   PUBLIC PROJECTS</text>
+<text x="934" y="29" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#bac6d6" text-anchor="end">ZCKFDY    /    RINTIK</text>
 <text x="24" y="113" font-family="Segoe UI,Arial,sans-serif" font-size="54" font-weight="700" fill="#ffffff" text-anchor="start">23</text>
-<text x="25" y="146" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="500" fill="#dfe8ef" text-anchor="start">Repositories</text>
-<text x="25" y="172" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="500" fill="#acb9c9" text-anchor="start">Excludes forks and this profile</text>
+<text x="25" y="146" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="500" fill="#edf4fa" text-anchor="start">Repositories</text>
+<text x="25" y="172" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="500" fill="#bac6d6" text-anchor="start">Excludes forks and this profile</text>
 <text x="354" y="78" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600" fill="#fff" text-anchor="start">Primary language by repository</text>
-<rect x="354.00" y="95" width="400.48" height="16" fill="#ffbf32"/>
-<rect x="354" y="129" width="11" height="11" fill="#ffbf32"/>
-<text x="373" y="141" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="500" fill="#dfe8ef" text-anchor="start">Jupyter Notebook</text>
-<text x="617" y="141" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#ffbf32" text-anchor="end">16</text>
-<rect x="757.48" y="95" width="148.30" height="16" fill="#85bde6"/>
-<rect x="650" y="129" width="11" height="11" fill="#85bde6"/>
-<text x="669" y="141" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="500" fill="#dfe8ef" text-anchor="start">Python</text>
-<text x="913" y="141" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#85bde6" text-anchor="end">6</text>
-<rect x="908.78" y="95" width="22.22" height="16" fill="#6cd2b0"/>
-<rect x="354" y="160" width="11" height="11" fill="#6cd2b0"/>
-<text x="373" y="172" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="500" fill="#dfe8ef" text-anchor="start">C#</text>
-<text x="617" y="172" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#6cd2b0" text-anchor="end">1</text>
+<rect x="354.00" y="95" width="400.48" height="16" fill="#99e5d8"/>
+<rect x="354" y="129" width="11" height="11" fill="#99e5d8"/>
+<text x="373" y="141" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="500" fill="#edf4fa" text-anchor="start">Jupyter Notebook</text>
+<text x="617" y="141" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#99e5d8" text-anchor="end">16</text>
+<rect x="757.48" y="95" width="148.30" height="16" fill="#c4adff"/>
+<rect x="650" y="129" width="11" height="11" fill="#c4adff"/>
+<text x="669" y="141" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="500" fill="#edf4fa" text-anchor="start">Python</text>
+<text x="913" y="141" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#c4adff" text-anchor="end">6</text>
+<rect x="908.78" y="95" width="22.22" height="16" fill="#f6c2d7"/>
+<rect x="354" y="160" width="11" height="11" fill="#f6c2d7"/>
+<text x="373" y="172" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="500" fill="#edf4fa" text-anchor="start">C#</text>
+<text x="617" y="172" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#f6c2d7" text-anchor="end">1</text>
 </svg>
