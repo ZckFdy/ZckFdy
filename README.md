@@ -1,4 +1,4 @@
-![Rintik | Silver hair, mint highlights and violet eyes](assets/rintik.webp)
+![Rintik | Silver hair, mint highlights and violet eyes](assets/rintik-signed.webp)
 
 ## Hi, I'm Zaky 👋
 
