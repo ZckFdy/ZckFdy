@@ -21,6 +21,8 @@ One question that stuck with me was how a model could score **94.91% accuracy** 
 
 ### ✦ GitHub activity
 
-[![Public project counts by primary language, refreshed weekly](assets/activity.svg)](https://github.com/ZckFdy?tab=repositories)
+[![Activity log, primary project languages, streaks and a 365-day contribution calendar](assets/activity.svg)](https://github.com/ZckFdy?tab=repositories)
+
+<sub>Updated daily from public GitHub data. Each project counts once by primary language. Forks and this profile are excluded from the language chart.</sub>
 
 [Browse all repositories →](https://github.com/ZckFdy?tab=repositories)
