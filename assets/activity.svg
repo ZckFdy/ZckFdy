@@ -58,7 +58,7 @@
 <text x="856" y="296" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="middle">days</text>
 <path d="M29 344q2 8 9 10q-7 2-9 10q-2-8-9-10q7-2 9-10" fill="#99e5d8"/>
 <text x="49" y="360" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#99e5d8" text-anchor="start">Contribution calendar</text>
-<text x="934" y="360" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="500" fill="#bac6d6" text-anchor="end">26 Dec 2025  –  25 Dec 2026</text>
+<text x="934" y="360" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="500" fill="#bac6d6" text-anchor="end">27 Dec 2025  –  26 Dec 2026</text>
 <text x="102.8" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Jan</text>
 <text x="168.39999999999998" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Feb</text>
 <text x="234.0" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Mar</text>
@@ -74,7 +74,6 @@
 <text x="22" y="430" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Mon</text>
 <text x="22" y="460" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Wed</text>
 <text x="22" y="490" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Fri</text>
-<rect x="70.0" y="479" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="70.0" y="494" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="86.4" y="404" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="86.4" y="419" width="13" height="12" rx="3" fill="#2b3142"/>
@@ -439,6 +438,7 @@
 <rect x="922.8" y="449" width="13" height="12" rx="3" fill="#c4adff"/>
 <rect x="922.8" y="464" width="13" height="12" rx="3" fill="#c4adff"/>
 <rect x="922.8" y="479" width="13" height="12" rx="3" fill="#c4adff"/>
+<rect x="922.8" y="494" width="13" height="12" rx="3" fill="#2b3142"/>
 <text x="70" y="527" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Contributions per day</text>
 <rect x="590" y="516" width="12" height="12" rx="3" fill="#2b3142"/>
 <text x="608" y="527" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">0</text>
