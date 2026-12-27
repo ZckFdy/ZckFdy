@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
-<title>377 contributions in 365 days, 6 day current streak, 6 day longest streak</title>
+<title>377 contributions in 365 days, 0 day current streak, 6 day longest streak</title>
 <rect x="0" y="0" width="370" height="314" rx="12" fill="#171924"/>
 <rect x="382" y="0" width="578" height="314" rx="12" fill="#171924"/>
 <rect x="0" y="326" width="960" height="214" rx="12" fill="#171924"/>
@@ -14,16 +14,16 @@
 <text x="347" y="112" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="650" fill="#f0f6fa" text-anchor="end">0</text>
 <rect x="22" y="132" width="7" height="7" rx="2" fill="#f6c2d7"/>
 <text x="40" y="142" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="500" fill="#bac6d6" text-anchor="start">Followers</text>
-<text x="347" y="142" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="650" fill="#f0f6fa" text-anchor="end">16</text>
+<text x="347" y="142" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="650" fill="#f0f6fa" text-anchor="end">17</text>
 <rect x="22" y="162" width="7" height="7" rx="2" fill="#a9dafa"/>
 <text x="40" y="172" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="500" fill="#bac6d6" text-anchor="start">Active days / 365</text>
 <text x="347" y="172" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="650" fill="#f0f6fa" text-anchor="end">26</text>
 <rect x="22" y="192" width="7" height="7" rx="2" fill="#99e5d8"/>
 <text x="40" y="202" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="500" fill="#bac6d6" text-anchor="start">Last 7 days</text>
-<text x="347" y="202" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="650" fill="#f0f6fa" text-anchor="end">237</text>
+<text x="347" y="202" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="650" fill="#f0f6fa" text-anchor="end">235</text>
 <rect x="22" y="222" width="7" height="7" rx="2" fill="#c4adff"/>
 <text x="40" y="232" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="500" fill="#bac6d6" text-anchor="start">Previous 7 days</text>
-<text x="347" y="232" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="650" fill="#f0f6fa" text-anchor="end">8</text>
+<text x="347" y="232" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="650" fill="#f0f6fa" text-anchor="end">10</text>
 <rect x="22" y="252" width="7" height="7" rx="2" fill="#f6c2d7"/>
 <text x="40" y="262" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="500" fill="#bac6d6" text-anchor="start">Daily average</text>
 <text x="347" y="262" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="650" fill="#f0f6fa" text-anchor="end">1.03</text>
@@ -50,7 +50,7 @@
 <text x="485" y="274" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#f0f6fa" text-anchor="middle">Contributions</text>
 <text x="485" y="296" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="middle">365 days</text>
 <circle cx="671" cy="205" r="43" stroke="#99e5d8" stroke-width="3" fill="#1d3037"/>
-<text x="671" y="218" font-family="Segoe UI,Arial,sans-serif" font-size="36" font-weight="700" fill="#99e5d8" text-anchor="middle">6</text>
+<text x="671" y="218" font-family="Segoe UI,Arial,sans-serif" font-size="36" font-weight="700" fill="#99e5d8" text-anchor="middle">0</text>
 <text x="671" y="274" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#f0f6fa" text-anchor="middle">Current streak</text>
 <text x="671" y="296" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="middle">days</text>
 <text x="856" y="218" font-family="Segoe UI,Arial,sans-serif" font-size="36" font-weight="700" fill="#c4adff" text-anchor="middle">6</text>
@@ -58,22 +58,28 @@
 <text x="856" y="296" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="middle">days</text>
 <path d="M29 344q2 8 9 10q-7 2-9 10q-2-8-9-10q7-2 9-10" fill="#99e5d8"/>
 <text x="49" y="360" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#99e5d8" text-anchor="start">Contribution calendar</text>
-<text x="934" y="360" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="500" fill="#bac6d6" text-anchor="end">27 Dec 2025  –  26 Dec 2026</text>
-<text x="102.8" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Jan</text>
-<text x="168.39999999999998" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Feb</text>
-<text x="234.0" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Mar</text>
-<text x="316.0" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Apr</text>
-<text x="381.59999999999997" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">May</text>
-<text x="463.59999999999997" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Jun</text>
-<text x="529.1999999999999" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Jul</text>
-<text x="594.8" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Aug</text>
-<text x="676.8" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Sep</text>
-<text x="742.4" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Oct</text>
-<text x="807.9999999999999" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Nov</text>
-<text x="889.9999999999999" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Dec</text>
+<text x="934" y="360" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="500" fill="#bac6d6" text-anchor="end">28 Dec 2025  –  27 Dec 2026</text>
+<text x="86.4" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Jan</text>
+<text x="152.0" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Feb</text>
+<text x="217.6" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Mar</text>
+<text x="299.59999999999997" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Apr</text>
+<text x="365.2" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">May</text>
+<text x="447.2" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Jun</text>
+<text x="512.8" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Jul</text>
+<text x="578.4" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Aug</text>
+<text x="660.4" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Sep</text>
+<text x="726.0" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Oct</text>
+<text x="791.5999999999999" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Nov</text>
+<text x="873.5999999999999" y="391" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Dec</text>
 <text x="22" y="430" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Mon</text>
 <text x="22" y="460" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Wed</text>
 <text x="22" y="490" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Fri</text>
+<rect x="70.0" y="404" width="13" height="12" rx="3" fill="#2b3142"/>
+<rect x="70.0" y="419" width="13" height="12" rx="3" fill="#2b3142"/>
+<rect x="70.0" y="434" width="13" height="12" rx="3" fill="#2b3142"/>
+<rect x="70.0" y="449" width="13" height="12" rx="3" fill="#2b3142"/>
+<rect x="70.0" y="464" width="13" height="12" rx="3" fill="#2b3142"/>
+<rect x="70.0" y="479" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="70.0" y="494" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="86.4" y="404" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="86.4" y="419" width="13" height="12" rx="3" fill="#2b3142"/>
@@ -95,14 +101,14 @@
 <rect x="119.2" y="449" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="119.2" y="464" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="119.2" y="479" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="119.2" y="494" width="13" height="12" rx="3" fill="#2b3142"/>
+<rect x="119.2" y="494" width="13" height="12" rx="3" fill="#35585e"/>
 <rect x="135.6" y="404" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="135.6" y="419" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="135.6" y="434" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="135.6" y="449" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="135.6" y="464" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="135.6" y="479" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="135.6" y="494" width="13" height="12" rx="3" fill="#35585e"/>
+<rect x="135.6" y="494" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="152.0" y="404" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="152.0" y="419" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="152.0" y="434" width="13" height="12" rx="3" fill="#2b3142"/>
@@ -219,17 +225,17 @@
 <rect x="414.4" y="419" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="414.4" y="434" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="414.4" y="449" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="414.4" y="464" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="414.4" y="479" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="414.4" y="494" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="430.8" y="404" width="13" height="12" rx="3" fill="#2b3142"/>
+<rect x="414.4" y="464" width="13" height="12" rx="3" fill="#c4adff"/>
+<rect x="414.4" y="479" width="13" height="12" rx="3" fill="#35585e"/>
+<rect x="414.4" y="494" width="13" height="12" rx="3" fill="#c4adff"/>
+<rect x="430.8" y="404" width="13" height="12" rx="3" fill="#c4adff"/>
 <rect x="430.8" y="419" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="430.8" y="434" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="430.8" y="449" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="430.8" y="464" width="13" height="12" rx="3" fill="#c4adff"/>
-<rect x="430.8" y="479" width="13" height="12" rx="3" fill="#35585e"/>
-<rect x="430.8" y="494" width="13" height="12" rx="3" fill="#c4adff"/>
-<rect x="447.2" y="404" width="13" height="12" rx="3" fill="#c4adff"/>
+<rect x="430.8" y="464" width="13" height="12" rx="3" fill="#2b3142"/>
+<rect x="430.8" y="479" width="13" height="12" rx="3" fill="#2b3142"/>
+<rect x="430.8" y="494" width="13" height="12" rx="3" fill="#2b3142"/>
+<rect x="447.2" y="404" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="447.2" y="419" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="447.2" y="434" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="447.2" y="449" width="13" height="12" rx="3" fill="#2b3142"/>
@@ -280,14 +286,14 @@
 <rect x="545.6" y="494" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="562.0" y="404" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="562.0" y="419" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="562.0" y="434" width="13" height="12" rx="3" fill="#2b3142"/>
+<rect x="562.0" y="434" width="13" height="12" rx="3" fill="#83deca"/>
 <rect x="562.0" y="449" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="562.0" y="464" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="562.0" y="479" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="562.0" y="494" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="578.4" y="404" width="13" height="12" rx="3" fill="#2b3142"/>
+<rect x="578.4" y="404" width="13" height="12" rx="3" fill="#35585e"/>
 <rect x="578.4" y="419" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="578.4" y="434" width="13" height="12" rx="3" fill="#83deca"/>
+<rect x="578.4" y="434" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="578.4" y="449" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="578.4" y="464" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="578.4" y="479" width="13" height="12" rx="3" fill="#2b3142"/>
@@ -299,19 +305,19 @@
 <rect x="594.8" y="464" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="594.8" y="479" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="594.8" y="494" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="611.2" y="404" width="13" height="12" rx="3" fill="#35585e"/>
+<rect x="611.2" y="404" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="611.2" y="419" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="611.2" y="434" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="611.2" y="449" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="611.2" y="464" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="611.2" y="479" width="13" height="12" rx="3" fill="#2b3142"/>
+<rect x="611.2" y="479" width="13" height="12" rx="3" fill="#35585e"/>
 <rect x="611.2" y="494" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="627.6" y="404" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="627.6" y="419" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="627.6" y="434" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="627.6" y="449" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="627.6" y="464" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="627.6" y="479" width="13" height="12" rx="3" fill="#35585e"/>
+<rect x="627.6" y="479" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="627.6" y="494" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="644.0" y="404" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="644.0" y="419" width="13" height="12" rx="3" fill="#2b3142"/>
@@ -366,19 +372,19 @@
 <rect x="758.8" y="419" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="758.8" y="434" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="758.8" y="449" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="758.8" y="464" width="13" height="12" rx="3" fill="#2b3142"/>
+<rect x="758.8" y="464" width="13" height="12" rx="3" fill="#35585e"/>
 <rect x="758.8" y="479" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="758.8" y="494" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="775.2" y="404" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="775.2" y="419" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="775.2" y="434" width="13" height="12" rx="3" fill="#2b3142"/>
+<rect x="775.2" y="434" width="13" height="12" rx="3" fill="#35585e"/>
 <rect x="775.2" y="449" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="775.2" y="464" width="13" height="12" rx="3" fill="#35585e"/>
+<rect x="775.2" y="464" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="775.2" y="479" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="775.2" y="494" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="791.6" y="404" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="791.6" y="419" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="791.6" y="434" width="13" height="12" rx="3" fill="#35585e"/>
+<rect x="791.6" y="434" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="791.6" y="449" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="791.6" y="464" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="791.6" y="479" width="13" height="12" rx="3" fill="#2b3142"/>
@@ -395,50 +401,44 @@
 <rect x="824.4" y="434" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="824.4" y="449" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="824.4" y="464" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="824.4" y="479" width="13" height="12" rx="3" fill="#2b3142"/>
+<rect x="824.4" y="479" width="13" height="12" rx="3" fill="#35585e"/>
 <rect x="824.4" y="494" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="840.8" y="404" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="840.8" y="419" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="840.8" y="434" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="840.8" y="449" width="13" height="12" rx="3" fill="#2b3142"/>
+<rect x="840.8" y="449" width="13" height="12" rx="3" fill="#4b8e89"/>
 <rect x="840.8" y="464" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="840.8" y="479" width="13" height="12" rx="3" fill="#35585e"/>
+<rect x="840.8" y="479" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="840.8" y="494" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="857.2" y="404" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="857.2" y="419" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="857.2" y="434" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="857.2" y="449" width="13" height="12" rx="3" fill="#4b8e89"/>
+<rect x="857.2" y="449" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="857.2" y="464" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="857.2" y="479" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="857.2" y="494" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="873.6" y="404" width="13" height="12" rx="3" fill="#2b3142"/>
+<rect x="857.2" y="494" width="13" height="12" rx="3" fill="#35585e"/>
+<rect x="873.6" y="404" width="13" height="12" rx="3" fill="#35585e"/>
 <rect x="873.6" y="419" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="873.6" y="434" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="873.6" y="449" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="873.6" y="464" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="873.6" y="479" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="873.6" y="494" width="13" height="12" rx="3" fill="#35585e"/>
-<rect x="890.0" y="404" width="13" height="12" rx="3" fill="#35585e"/>
+<rect x="873.6" y="464" width="13" height="12" rx="3" fill="#4b8e89"/>
+<rect x="873.6" y="479" width="13" height="12" rx="3" fill="#35585e"/>
+<rect x="873.6" y="494" width="13" height="12" rx="3" fill="#2b3142"/>
+<rect x="890.0" y="404" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="890.0" y="419" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="890.0" y="434" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="890.0" y="449" width="13" height="12" rx="3" fill="#2b3142"/>
+<rect x="890.0" y="434" width="13" height="12" rx="3" fill="#35585e"/>
+<rect x="890.0" y="449" width="13" height="12" rx="3" fill="#35585e"/>
 <rect x="890.0" y="464" width="13" height="12" rx="3" fill="#4b8e89"/>
-<rect x="890.0" y="479" width="13" height="12" rx="3" fill="#35585e"/>
+<rect x="890.0" y="479" width="13" height="12" rx="3" fill="#2b3142"/>
 <rect x="890.0" y="494" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="906.4" y="404" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="906.4" y="419" width="13" height="12" rx="3" fill="#2b3142"/>
+<rect x="906.4" y="404" width="13" height="12" rx="3" fill="#35585e"/>
+<rect x="906.4" y="419" width="13" height="12" rx="3" fill="#c4adff"/>
 <rect x="906.4" y="434" width="13" height="12" rx="3" fill="#35585e"/>
-<rect x="906.4" y="449" width="13" height="12" rx="3" fill="#35585e"/>
-<rect x="906.4" y="464" width="13" height="12" rx="3" fill="#4b8e89"/>
-<rect x="906.4" y="479" width="13" height="12" rx="3" fill="#2b3142"/>
+<rect x="906.4" y="449" width="13" height="12" rx="3" fill="#c4adff"/>
+<rect x="906.4" y="464" width="13" height="12" rx="3" fill="#c4adff"/>
+<rect x="906.4" y="479" width="13" height="12" rx="3" fill="#c4adff"/>
 <rect x="906.4" y="494" width="13" height="12" rx="3" fill="#2b3142"/>
-<rect x="922.8" y="404" width="13" height="12" rx="3" fill="#35585e"/>
-<rect x="922.8" y="419" width="13" height="12" rx="3" fill="#c4adff"/>
-<rect x="922.8" y="434" width="13" height="12" rx="3" fill="#35585e"/>
-<rect x="922.8" y="449" width="13" height="12" rx="3" fill="#c4adff"/>
-<rect x="922.8" y="464" width="13" height="12" rx="3" fill="#c4adff"/>
-<rect x="922.8" y="479" width="13" height="12" rx="3" fill="#c4adff"/>
-<rect x="922.8" y="494" width="13" height="12" rx="3" fill="#2b3142"/>
+<rect x="922.8" y="404" width="13" height="12" rx="3" fill="#2b3142"/>
 <text x="70" y="527" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">Contributions per day</text>
 <rect x="590" y="516" width="12" height="12" rx="3" fill="#2b3142"/>
 <text x="608" y="527" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#bac6d6" text-anchor="start">0</text>
